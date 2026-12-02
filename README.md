@@ -28,10 +28,11 @@ O ambiente é formalmente definido pela quíntupla $\mathcal{M} = \langle \mathc
 
 **Equação de Bellman de Otimalidade**
 
-O objetivo dos algoritmos de resolução é encontrar a função valor ótima $v_*(s)$ e a política ótima $\pi_*(s)$:
+O objetivo dos algoritmos de resolução é encontrar a função valor ótima $v_{\ast}(s)$ e a política ótima $\pi_{\ast}(s)$:
 
-$$v_*(s) = \max_{a \in \mathcal{A}} \sum_{s' \in \mathcal{S}^+, r} p(s', r \mid s, a) \left[ r + \gamma v_*(s') \right]$$
-
+$$
+v_{\ast}(s) = \max_{a \in \mathcal{A}} \sum_{s' \in \mathcal{S}^+, r} p(s', r \mid s, a) \left[ r + \gamma v_{\ast}(s') \right]
+$$
 
 ###  Estrutura do Projeto
 ---

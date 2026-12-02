@@ -60,10 +60,10 @@ class BrushMode:
 
 
 class AssetManager:
-    """Gerencia os sprites do ratinho, do queijo (Quejo.png/queijo.png) e da ratoeira (Ratoera.png/ratoeira.png)."""
+    """Gerencia os sprites do ratinho, do queijo (Queijo.png/queijo.png) e da ratoeira (Ratoeira.png/ratoeira.png)."""
 
-    CHEESE_CANDIDATES = ("Quejo.png", "queijo.png", "cheese.png")
-    TRAP_CANDIDATES = ("Ratoera.png", "ratoeira.png", "trap.png")
+    CHEESE_CANDIDATES = ("Queijo.png", "queijo.png", "cheese.png")
+    TRAP_CANDIDATES = ("Ratoeira.png", "ratoeira.png", "trap.png")
 
     def __init__(self) -> None:
         self.raw_mouse: dict[Action, pygame.Surface] = {}

@@ -1,6 +1,11 @@
 ## Stochastic Gridworld MDP 
 
-Implementação computacional de um **Processo de Decisão de Markov (MDP)** estocástico em ambiente *Gridworld* (problema clássico do rato e do queijo), desenvolvido como trabalho prático da disciplina de Processos Estocásticos da FGV/EMAP.
+Implementação computacional de um **Processo de Decisão de Markov (MDP)** estocástico em ambiente *Gridworld* (problema clássico do rato e do queijo), desenvolvido como trabalho prático da disciplina de Processos Estocásticos da FGV/EMAP por:
+
+* **Samyra Mara Candido Silva**
+* **Eliane da Silva Moreira**
+* **Stephany Casali de Oliveira**
+* **Lucas Batista Perreira**
 
 O projeto modela a tomada de decisão sequencial sob incerteza, onde um agente navega por um tabuleiro sujeito a escorregamentos estocásticos, buscando maximizar o retorno esperado descontado ao alcançar objetivos positivos (queijo) e evitar estados terminais negativos (armadilhas).
 
